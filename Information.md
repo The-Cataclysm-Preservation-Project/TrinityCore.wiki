@@ -1,0 +1,19 @@
+Welcome to the TrinityCore 4.3.4.15595 wiki. This page is going to address all common questions to help you to learn about this version of the software.
+
+Can I play with my patched wow.exe?
+No. In order to use this software you need to compile the connection patcher project and use the executable to patch a original wow.exe or wow-64.exe with version 4.3.4.15595. This is because this version of the core uses a different way of communicating with the server than old private servers do.
+
+What do I need to patch?
+You have to patch the following game components:
+* the Wow.exe or Wow-64.exe
+* the Battle.net.dll or Battle.net-64.dll
+* the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
+https://github.com/The-Cataclysm-Preservation-Project/AuthModules
+
+I have patched everything, what now?
+Once the patching is complete you should have a Wow-patched.exe or a Wow-64-patched.exe as well as a battle.net-patched.dll or a battle.net-64-patched.dll. If that is the case, delete the original battle.net.dll and replace it with the patched version. Once it's done you are set to go
+
+I cannot login
+If you fail to login it can have multiple reasons:
+1. You have to use battlenet accounts. These accounts are different from regular game accounts. They are created via the bnetaccount create command and usual look similar to this: username@mailadress.
+2. You screwed up in the previous steps and did not rename the battle.net-patched.dll properly or you fucked up the auth modules. Check that.
