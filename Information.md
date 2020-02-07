@@ -28,4 +28,5 @@ If you fail to login it can have multiple reasons:
 In order to patch successfully all files must be in the same directly of the connection patcher. Once you start patching the wow.exe file it will patch everything directly after that. So make sure everything is there.
 
 **I need a full client**
+
 Unfortunaltely this is your problem. Because of legal reasons we will not provide any client downloads nor any link to a download. You're on your own with that.
