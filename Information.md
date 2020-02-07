@@ -24,4 +24,5 @@ If you fail to login it can have multiple reasons:
 3. realmlist.wtf is no longer used. Instead we use the config.wtf file with the SET portal argument.
 
 **The patcher did not patch everything**
+
 In order to patch successfully all files must be in the same directly of the connection patcher. Once you start patching the wow.exe file it will patch everything directly after that. So make sure everything is there.
