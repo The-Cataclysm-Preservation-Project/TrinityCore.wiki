@@ -21,8 +21,9 @@ Once the patching is complete you should have a Wow-patched.exe or a Wow-64-patc
 If you fail to login it can have multiple reasons:
 1. You have to use battlenet accounts. These accounts are different from regular game accounts. They are created via the bnetaccount create command and usual look similar to this: username@mailadress.
 2. You screwed up in the previous steps and did not rename the battle.net-patched.dll properly or you fucked up the auth modules. Check that.
-3. realmlist.wtf is no longer used. Instead we use the config.wtf file with the SET portal argument.
-4. If you get the invalid version login error you have to delete the original wow launcher from your client directory as it's also being checked on login. Since the launcher is deprecated and useless anyways you can safely delete it.
+3. You are missing the correct .auth files in C:\Program Data\Blizzard Entertainment\Battle.net
+4. realmlist.wtf is no longer used. Instead we use the config.wtf file with the SET portal argument.
+5. If you get the invalid version login error you have to delete the original wow launcher from your client directory as it's also being checked on login. Since the launcher is deprecated and useless anyways you can safely delete it.
 
 **The patcher did not patch everything**
 
