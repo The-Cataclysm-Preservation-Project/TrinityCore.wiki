@@ -1,0 +1,1 @@
+Please check [Information](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Information)
