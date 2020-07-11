@@ -1,10 +1,11 @@
-Welcome to the TrinityCore 4.3.4.15595 wiki. This page is going to address all common questions to help you to learn about this version of the software.
+# Welcome to the TrinityCore 4.3.4.15595 wiki
+This page is going to address all common questions to help you to learn about this version of the software.
 
-**Can I play with my patched wow.exe?**
+### Can I play with my patched wow.exe?
 
 No. In order to use this software you need to compile the connection patcher project and use the executable to patch a original wow.exe or wow-64.exe with version 4.3.4.15595. This is because this version of the core uses a different way of communicating with the server than old private servers do.
 
-**What do I need to patch?**
+### What do I need to patch?
 
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
@@ -12,13 +13,13 @@ You have to patch the following game components:
 * the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
 https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 
-THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers.
+**_THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers._**
 
-**I have patched everything, what now?**
+### I have patched everything, what now?
 
 Once the patching is complete you should have a Wow-patched.exe or a Wow-64-patched.exe as well as a battle.net-patched.dll or a battle.net-64-patched.dll. If that is the case, delete the original battle.net.dll and replace it with the patched version. Once it's done you are set to go
 
-**I cannot login**
+### I cannot login
 
 If you fail to login it can have multiple reasons:
 1. You have to use battlenet accounts. These accounts are different from regular game accounts. They are created via the bnetaccount create command and usual look similar to this: username@mailadress.
@@ -28,10 +29,11 @@ If you fail to login it can have multiple reasons:
 5. If you get the invalid version login error you have to delete the original wow launcher from your client directory as it's also being checked on login. Since the launcher is deprecated and useless anyways you can safely delete it.
 6. Make sure that your ports are all opened for the connections. Battle.net uses port 1119 and the Worldserver uses the ports 8085 and 8086
 
-**The patcher did not patch everything**
+### The patcher did not patch everything
 
 In order to patch successfully all files must be in the same directly of the connection patcher. Once you start patching the wow.exe file it will patch everything directly after that. So make sure everything is there.
 
-**I need a full client**
+### I need a full client
 
 Unfortunaltely this is your problem. Because of legal reasons we will not provide any client downloads nor any link to a download. You're on your own with that.
+Note: google for `world of warcraft 4.3.4.15595 x64 download edgesuit`
