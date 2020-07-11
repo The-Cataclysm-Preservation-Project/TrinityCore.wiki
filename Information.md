@@ -36,4 +36,4 @@ In order to patch successfully all files must be in the same directly of the con
 ### I need a full client
 
 Unfortunaltely this is your problem. Because of legal reasons we will not provide any client downloads nor any link to a download. You're on your own with that.
-Note: google for `world of warcraft 4.3.4.15595 x64 download edgesuit`
+Note: google for `world of warcraft 4.3.4.15595 x64 download`
