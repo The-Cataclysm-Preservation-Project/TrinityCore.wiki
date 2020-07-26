@@ -14,6 +14,7 @@ You have to patch the following game components:
 https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 
 **_THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers._**
+If you have been playing on other private server with your WoW.exe, your exe is defitnively NOT original.
 
 ### I have patched everything, what now?
 
