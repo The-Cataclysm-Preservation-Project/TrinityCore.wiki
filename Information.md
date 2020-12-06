@@ -16,7 +16,7 @@ https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 1. Get a Clean Wow.exe and a clean Battle.net.dll (4.3.4.15595) and/or Wow-64.exe and Battle-64.net.dll
 2. Drag Wow.exe and/or Wow-64.exe on connection_patcher
 3. Check log if everything worked
-4. Rename the existing Wow.exe and Battle.net.dll and/or Wow-43.exe and Battle-64.net.dll 
+4. Rename the existing Wow.exe and Battle.net.dll and/or Wow-64.exe and Battle-64.net.dll 
 OR 
 move them to another folder
 5. Rename the Wow_patched.exe and the Battle.net_patched.dll and/or the Wow-64_patched.exe and Battle-64.net_patched.dll
