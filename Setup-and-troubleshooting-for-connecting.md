@@ -54,3 +54,4 @@ In order to patch successfully all files must be in the same directly of the con
 You may check out our [ClientDownloader](https://github.com/The-Cataclysm-Preservation-Project/ClientDownloader).
 It downloads base data like: Wow.exe(Wow-64.exe) and Battle.net.dll(Battle.net-64.dll) from blizzard servers (as long they are available).
 To get the rest data you may use [WowRegeneration](https://github.com/The-Cataclysm-Preservation-Project/wowregeneration).
+Because of legal reasons there will be no torrent or hosting of a full client. Use the provided tools to retrieve the original data from Retail servers.
