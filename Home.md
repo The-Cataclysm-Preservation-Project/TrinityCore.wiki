@@ -1,1 +1,1 @@
-Please check [Information](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Information)
+Please check [Setup and troubleshooting for connecting](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Setup-and-troubleshooting-for-connecting)
