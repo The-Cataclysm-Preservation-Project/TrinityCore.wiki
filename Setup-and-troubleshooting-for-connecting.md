@@ -8,28 +8,49 @@ If you have been able to play with your exe file on other private servers, your 
 
 ### What do I need to patch?
 
+#### Windows:
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
-* the Battle.net.dll or Battle.net-64.dll
+* the Battle.net.dll or Battle.net-64.dll (happens automatically)
 * the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
 https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 
-1. Get a Clean Wow.exe and a clean Battle.net.dll (4.3.4.15595) and/or Wow-64.exe and Battle-64.net.dll
+1. Get a Clean Wow.exe and a clean Battle.net.dll (4.3.4.15595) and/or Wow-64.exe and Battle-64.net.dll (look at 'I need a full client')
 2. Drag Wow.exe and/or Wow-64.exe on connection_patcher
 3. Check log if everything worked
 4. Rename the existing Wow.exe and Battle.net.dll and/or Wow-64.exe and Battle-64.net.dll 
 OR 
 move them to another folder
 5. Rename the Wow_patched.exe and the Battle.net_patched.dll and/or the Wow-64_patched.exe and Battle-64.net_patched.dll
-to:
-Wow.exe
-Battle.net.dll
-Wow-64.exe
-Battle-64.net.dll
-6. If you have a Launcher.exe, rename it into something else (e.g. Launcher-Backup.exe)
+to: Wow.exe Battle.net.dll Wow-64.exe Battle-64.net.dll
+6. If you have a Launcher.exe rename it into something else (e.g. Launcher-Backup.exe)
 
 **_THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers._**
 If you have been playing on other private server with your WoW.exe, your exe is defitnively NOT original.
+
+#### MacOS:
+You have to patch the following game components:
+* the 'World of Warcraft-64.app' (in fact the components inside are being patched)
+* the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
+https://github.com/The-Cataclysm-Preservation-Project/AuthModules
+
+1. Get a clean 'World of Warcraft-64.app' (look at 'I need a full client')
+2. Open Terminal and drag connection_patcher on it and after that the 'World of Warcraft-64.app' and hit Return/Enter.
+3. Check log if everything worked
+4. Rename the existing 'World of Warcraft-64.app'
+OR 
+move them to another folder
+5. Rename 'World of Warcraft-64_patched.app' to 'World of Warcraft-64.app'
+6. If you have a Launcher.app rename it into something else (e.g. Launcher-Backup.app)
+7. Go to '/Users/Shared/Blizzard/Battle.net/Cache/19/c9/' folder and locate the '19C91B68752B7826DF498BF73ACA1103C86962A9A55A0A7033E5AD895F4D927C.auth' file
+8. Rightclick and select 'Get Info' and check 'Locked' 
+
+![Screenshot 2022-02-24 at 01 21 42](https://user-images.githubusercontent.com/846960/155433263-ab66580c-143e-43a4-ab69-740f24825fbd.png)
+**This is important!**
+
+**_THE APP MUST BE ORIGINAL! You can NOT patch an app file that has already
+ been patched for private servers._**
+If you have been playing on other private server with your 'World of Warcraft-64.app', your app is defitnively NOT original.
 
 ### I have patched everything, what now?
 
@@ -60,6 +81,7 @@ It downloads base data like: Wow.exe(Wow-64.exe) and Battle.net.dll(Battle.net-6
 Note: Since macOS Catalina 32bit software won't work anymore.
 You have to download the 64bit app from: http://us.media.battle.net.edgesuite.net/downloads/wow-installers/live/WoWLive-64-Mac-15595.zip
 
+The 32bit client can't be patched (yet). Please use the 64bit client.
 Create a .sh file, add the code below and execute it via the terminal by `sh example.sh`
 ```
 #!/bin/sh
