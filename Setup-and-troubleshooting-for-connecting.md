@@ -8,6 +8,15 @@ If you have been able to play with your exe file on other private servers, your 
 
 ### What do I need to patch?
 
+Both Windows and MacOS need a valid WoW.mfil in the World of Warcraft root dir with following content:
+```
+version=2
+server=akamai
+    location=http://dist.blizzard.com.edgesuite.net/wow-pod-retail/EU/15050.direct/
+manifest_partial=wow-15595-0C3502F50D17376754B9E9CB0109F4C5.mfil
+```
+Make sure you protect the file from changes by setting write protection (Windows) or locked (MacOS)
+
 #### Windows:
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
