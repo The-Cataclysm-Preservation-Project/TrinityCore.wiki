@@ -1,9 +1,9 @@
 # Welcome to the TrinityCore 4.3.4.15595 wiki
 This page is going to address all common questions to help you to learn about this version of the software.
 
-### Can I play with my patched wow.exe?
+### Can I play with my wow.exe of a private server?
 
-No. In order to use this software you need to compile the connection patcher project and use the executable to patch a original wow.exe or wow-64.exe with version 4.3.4.15595. This is because this version of the core uses a different way of communicating with the server than old private servers do.
+Most likely **NO**, unless they are using TCPP core. In order to use this software you need to compile the connection patcher project and use the executable to patch a original wow.exe or wow-64.exe with version 4.3.4.15595. This is because this version of the core uses a different way of communicating with the server than old private servers do.
 If you have been able to play with your exe file on other private servers, your exe is not 'clean' and is not compatible for the further steps. You need a clean installation of the client.
 
 ### I cannot login
