@@ -6,7 +6,7 @@ _**Note 1:** client_launcher_32 will **only** run 32bit Wow and client_launcher_
 
 _**Note 2:** You need client_launcher_XX.exe **AND** client_patcher_XX.dll_
 
-_**Note 3:** Minimum Boost version is 1.74 (Windows)
+_**Note 3:** Minimum Boost version is 1.74 (Windows)_
 
 Step 1: Get Clean Wow.exe and Battle.net.dll or the 64bit version
 
