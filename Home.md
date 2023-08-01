@@ -1,1 +1,21 @@
+## How to connect using connection_patcher
 Please check [Setup and troubleshooting for connecting](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Setup-and-troubleshooting-for-connecting)
+
+## How to connect using client_launcher and client_patcher
+_**Note 1:** client_launcher_32 will **only** run 32bit Wow and client_launcher_64 **only** 64bit Wow_
+
+_**Note 2:** You need client_launcher_XX.exe **AND** client_patcher_XX.dll_
+
+Step 1: Get Clean Wow.exe and Battle.net.dll or the 64bit version
+
+Step 2: Make sure there is no original Launcher.exe inside WoW folder
+
+Step 3: Get client_launcher_32.exe and client_patcher_32.dll or client_launcher_64.exe and client_patcher_64.dll and place them into wow folder.
+
+Step 4: Run client_launcher
+
+**Additional options:** 
+
+--console (displays client_patcher console (it's the AllocConsole of Wow Process)
+
+--path -> path to Wow folder if launched outside wow folder
