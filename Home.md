@@ -6,7 +6,7 @@ Please check https://trinitycore.info/ for general information about TrinityCore
 ## I need a full client
 Please check [I need a full client](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/I-need-a-full-client)
 
-**Note: If you followed the "I need a full client" part, you can skip this part!**
+**Windows only note: If you followed the "I need a full client" part, you can skip this part!**
 
 Both Windows and MacOS need a valid WoW.mfil in the World of Warcraft root dir with following content:
 ```
