@@ -8,7 +8,7 @@ https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 1. You have to download all modules by yourself.
 https://github.com/The-Cataclysm-Preservation-Project/AuthModules/tree/master/Windows
 The path must be exactly the same "C:/ProgramData/Blizzard Entertainment/Battle.net/Cache/..." as represented in the repository.
-2. Get a **Clean** Wow.exe and a clean Battle.net.dll (4.3.4.15595) and/or Wow-64.exe and Battle-64.net.dll (look at 'I need a full client') !!! DO NOT HAVE THEM IN USERS FOLDER (e.g. C:/Users/braindead/Wow) CHOOSE A PATH LIKE C:/Games/WoW/ !!!
+2. Get a **Clean** Wow.exe and a **clean** Battle.net.dll (4.3.4.15595) and/or Wow-64.exe and Battle-64.net.dll (look at 'I need a full client') !!! DO NOT HAVE THEM IN USERS FOLDER (e.g. C:/Users/braindead/Wow) CHOOSE A PATH LIKE C:/Games/WoW/ !!!
 3. Drag Wow.exe and/or Wow-64.exe on connection_patcher
 4. Check log if everything worked
 5. Rename the existing Wow.exe and Battle.net.dll and/or Wow-64.exe and Battle-64.net.dll 
@@ -24,7 +24,7 @@ You have to patch the following game components:
 * the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
 https://github.com/The-Cataclysm-Preservation-Project/AuthModules
 
-1. Get a clean 'World of Warcraft-64.app' (look at 'I need a full client')
+1. Get a **clean** 'World of Warcraft-64.app' (look at 'I need a full client')
 2. Open Terminal and drag connection_patcher on it and after that the 'World of Warcraft-64.app' and hit Return/Enter.
 3. Check log if everything worked
 4. Rename the existing 'World of Warcraft-64.app'
