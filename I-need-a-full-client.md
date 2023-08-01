@@ -1,5 +1,3 @@
-# I need a full client
-
 ## Windows:
 You may check out our [ClientDownloader](https://github.com/The-Cataclysm-Preservation-Project/ClientDownloader).
 It downloads base data like: Wow.exe(Wow-64.exe) and Battle.net.dll(Battle.net-64.dll) from blizzard servers (as long they are available).
