@@ -2,7 +2,7 @@
 You may check out our [ClientDownloader](https://github.com/The-Cataclysm-Preservation-Project/ClientDownloader).
 It downloads base data like: Wow.exe(Wow-64.exe) and Battle.net.dll(Battle.net-64.dll) from blizzard servers (as long they are available).
 
-**Note: The ClientDownloader does not download any content for the Data folder! FOLLOW BELOW!**
+**Note: The ClientDownloader does not download any content for the Data folder! FOLLOW NEXT STEP!**
 
 To get the rest data you may use [WowRegeneration](https://github.com/The-Cataclysm-Preservation-Project/wowregeneration).
 Because of legal reasons there will be no torrent or hosting of a full client. Use the provided tools to retrieve the original data from Retail servers.
@@ -189,7 +189,7 @@ curl http://dist.blizzard.com.edgesuite.net/repair/wow/7/5/75223C9860C6CFFB1A2C6
 curl http://dist.blizzard.com.edgesuite.net/repair/wow/9/3/93801B6A68034E514D30138BA0783C02 --create-dirs -o 'Data/enUS/TechSupport.url'
 ```
 
-**Note: The script does not download any content for the Data folder! FOLLOW BELOW!**
+**Note: The script does not download any content for the Data folder! FOLLOW NEXT STEP!**
 
 To get the rest data you may use [WowRegeneration](https://github.com/The-Cataclysm-Preservation-Project/wowregeneration).
 Because of legal reasons there will be no torrent or hosting of a full client. Use the provided tools to retrieve the original data from Retail servers.
