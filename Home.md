@@ -1,3 +1,8 @@
+# Welcome to the TrinityCore 4.3.4.15595 wiki
+This page is going to address all TCPP related information.
+
+Please check https://trinitycore.info/ for general information about TrinityCore (e.g. setup).
+
 ## I need a full client
 Please check [I need a full client ](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/I-need-a-full-client)
 
