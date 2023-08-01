@@ -42,11 +42,7 @@ move them to another folder
 **This is important!**
 
 ## Linux:
-Linux is not supported. The new patching method requires the client to have access to the programm data directory which is not emulated by Wine or Proton so unless you can replicate that filesystem 1:1 do not expect the patcher to work on your OS. The auth modules are a crucial component for the login process so skipping them will not work.
-
-**_THE APP MUST BE ORIGINAL! You can NOT patch an app file that has already
- been patched for private servers._**
-If you have been playing on other private server with your 'World of Warcraft-64.app', your app is defitnively NOT original.
+Linux is not officially supported. But there are people who are running it on wine. Ask in the discord.
 
 ## I have patched everything, what now?
 
