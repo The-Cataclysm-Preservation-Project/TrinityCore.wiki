@@ -15,6 +15,7 @@ If you fail to login it can have multiple reasons:
 4. realmlist.wtf is no longer used. Instead we use the config.wtf file with the SET portal argument.
 5. If you get the invalid version login error you have to delete the original wow launcher from your client directory as it's also being checked on login. Since the launcher is deprecated and useless anyways you can safely delete it.
 6. Make sure that your ports are all opened for the connections. Battle.net uses port 1119 and the Worldserver uses the ports 8085 and 8086
+7. You may still have Launcher.app/exe inside your Wow folder, delete it
 
 ### The patcher did not patch everything
 
