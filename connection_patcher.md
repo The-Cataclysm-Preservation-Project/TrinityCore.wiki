@@ -18,9 +18,6 @@ move them to another folder
 to: Wow.exe Battle.net.dll Wow-64.exe Battle-64.net.dll
 7. If you have a Launcher.exe rename it into something else (e.g. Launcher-Backup.exe)
 
-**_THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers._**
-If you have been playing on other private server with your WoW.exe, your exe is defitnively NOT original.
-
 ## MacOS:
 You have to patch the following game components:
 * the 'World of Warcraft-64.app' (in fact the components inside are being patched)
