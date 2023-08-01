@@ -18,9 +18,10 @@ manifest_partial=wow-15595-0C3502F50D17376754B9E9CB0109F4C5.mfil
 Make sure you protect the file from changes by setting write protection (Windows) or locked (MacOS)
 
 ## How to connect using connection_patcher
+Please check [connection_patcher](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/connection_patcher)
 
 
-## How to connect using client_launcher and client_patcher
+## How to connect using client_launcher and client_patcher (WINDOWS ONLY!)
 _**Note 1:** client_launcher_32 will **only** run 32bit Wow and client_launcher_64 **only** 64bit Wow_
 
 _**Note 2:** You need client_launcher_XX.exe **AND** client_patcher_XX.dll_
@@ -42,4 +43,4 @@ Step 4: Run client_launcher
 --path -> path to Wow folder if launched outside wow folder
 
 ## Troubleshooting
-Please check [Troubleshooting for connecting](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Setup-and-troubleshooting-for-connecting)
+Please check [Troubleshooting](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Troubleshooting)
