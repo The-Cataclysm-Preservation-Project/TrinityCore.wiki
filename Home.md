@@ -1,3 +1,6 @@
+## I need a full client
+Please check [I need a full client ](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/I-need-a-full-client)
+
 ## How to connect using connection_patcher
 Please check [Setup and troubleshooting for connecting](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/Setup-and-troubleshooting-for-connecting)
 
