@@ -1,4 +1,4 @@
-#### Windows:
+## Windows:
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
 * the Battle.net.dll or Battle.net-64.dll (happens automatically)
@@ -21,7 +21,7 @@ to: Wow.exe Battle.net.dll Wow-64.exe Battle-64.net.dll
 **_THE EXE AND DLL FILES MUST BE ORIGINAL! You can NOT patch a exe file that has already been patched for private servers._**
 If you have been playing on other private server with your WoW.exe, your exe is defitnively NOT original.
 
-#### MacOS:
+## MacOS:
 You have to patch the following game components:
 * the 'World of Warcraft-64.app' (in fact the components inside are being patched)
 * the Wow authentication modules which will be downloaded and patched by the connection patcher itself. If the connection patcher should somehow fail to retrieve the auth modules, you can find a backup dump of the modules here:
@@ -41,13 +41,13 @@ move them to another folder
 ![Screenshot 2022-02-24 at 01 21 42](https://user-images.githubusercontent.com/846960/155433263-ab66580c-143e-43a4-ab69-740f24825fbd.png)
 **This is important!**
 
-#### Linux:
+## Linux:
 Linux is not supported. The new patching method requires the client to have access to the programm data directory which is not emulated by Wine or Proton so unless you can replicate that filesystem 1:1 do not expect the patcher to work on your OS. The auth modules are a crucial component for the login process so skipping them will not work.
 
 **_THE APP MUST BE ORIGINAL! You can NOT patch an app file that has already
  been patched for private servers._**
 If you have been playing on other private server with your 'World of Warcraft-64.app', your app is defitnively NOT original.
 
-### I have patched everything, what now?
+## I have patched everything, what now?
 
 Once the patching is complete you should have a Wow-patched.exe or a Wow-64-patched.exe as well as a battle.net-patched.dll or a battle.net-64-patched.dll. If that is the case, delete the original battle.net.dll and replace it with the patched version. Once it's done you are set to go
