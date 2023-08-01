@@ -4,9 +4,9 @@ This page is going to address all TCPP related information.
 Please check https://trinitycore.info/ for general information about TrinityCore (e.g. setup).
 
 ## I need a full client
-Please check [I need a full client ](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/I-need-a-full-client)
+Please check [I need a full client](https://github.com/The-Cataclysm-Preservation-Project/TrinityCore/wiki/I-need-a-full-client)
 
-## How to connect using connection_patcher
+**Note: If you followed the "I need a full client" part, you can skip this part!**
 
 Both Windows and MacOS need a valid WoW.mfil in the World of Warcraft root dir with following content:
 ```
@@ -17,6 +17,7 @@ manifest_partial=wow-15595-0C3502F50D17376754B9E9CB0109F4C5.mfil
 ```
 Make sure you protect the file from changes by setting write protection (Windows) or locked (MacOS)
 
+## How to connect using connection_patcher
 #### Windows:
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
