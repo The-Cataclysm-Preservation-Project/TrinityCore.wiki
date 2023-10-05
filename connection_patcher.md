@@ -1,3 +1,7 @@
+## Required Actions
+To connect to server you need to edit Config.WTF in WTF folder! (realmlist.wtf is not a thing in this project anymore)
+
+`SET portal "127.0.0.1"`
 ## Windows:
 You have to patch the following game components:
 * the Wow.exe or Wow-64.exe
