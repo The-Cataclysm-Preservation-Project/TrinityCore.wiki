@@ -30,6 +30,10 @@ _**Note 3:** You may need to copy some OpenSSL dlls too_
 
 _**Note 4:** You need to start Wow with launcher all the time to be able to play on TCPP_
 
+**REQUIRED:** To connect to server you need to edit Config.WTF in WTF folder! (realmlist.wtf is not a thing in this project anymore)
+
+`SET portal "127.0.0.1"`
+
 Step 1: Get Clean Wow.exe and Battle.net.dll or the 64bit version
 
 Step 2: Make sure there is no original Launcher.exe inside WoW folder
